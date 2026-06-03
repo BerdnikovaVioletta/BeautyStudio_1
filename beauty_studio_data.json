@@ -1,0 +1,121 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "full_name": "Администратор",
+      "phone": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "full_name": "Анна Смирнова",
+      "phone": "+7(999)111-22-33",
+      "password": "master123",
+      "role": "master",
+      "specialization": "Маникюр"
+    },
+    {
+      "id": 3,
+      "full_name": "Елена Иванова",
+      "phone": "+7(999)444-55-66",
+      "password": "master123",
+      "role": "master",
+      "specialization": "Парикмахерские услуги"
+    },
+    {
+      "id": 4,
+      "full_name": "Мария Петрова",
+      "phone": "+7(999)777-88-99",
+      "password": "master123",
+      "role": "master",
+      "specialization": "Косметология"
+    },
+    {
+      "id": 5,
+      "full_name": "Смирнова Анна Леонидовна",
+      "phone": "+7(999)123-44-55",
+      "password": "client123",
+      "role": "client"
+    },
+    {
+      "id": 6,
+      "full_name": "Васильева Василиса",
+      "phone": "+7(999)111-23-45",
+      "password": "Vas123",
+      "role": "client"
+    }
+  ],
+  "next_user_id": 7,
+  "bookings": [
+    {
+      "id": 4,
+      "client_id": 5,
+      "master_id": 2,
+      "service_id": 1,
+      "date": "2026-05-25",
+      "time": "09:00",
+      "status": "Отменена"
+    }
+  ],
+  "next_booking_id": 5,
+  "services": [
+    {
+      "id": 1,
+      "name": "Маникюр",
+      "category": "Ногтевой сервис",
+      "duration": 60,
+      "price": 1000
+    },
+    {
+      "id": 2,
+      "name": "Педикюр",
+      "category": "Ногтевой сервис",
+      "duration": 90,
+      "price": 1500
+    },
+    {
+      "id": 3,
+      "name": "Стрижка",
+      "category": "Парикмахерские услуги",
+      "duration": 45,
+      "price": 800
+    },
+    {
+      "id": 4,
+      "name": "Окрашивание",
+      "category": "Парикмахерские услуги",
+      "duration": 120,
+      "price": 3000
+    },
+    {
+      "id": 5,
+      "name": "Чистка лица",
+      "category": "Косметология",
+      "duration": 60,
+      "price": 2000
+    }
+  ],
+  "master_services": [
+    {
+      "master_id": 2,
+      "service_id": 1
+    },
+    {
+      "master_id": 2,
+      "service_id": 2
+    },
+    {
+      "master_id": 3,
+      "service_id": 3
+    },
+    {
+      "master_id": 3,
+      "service_id": 4
+    },
+    {
+      "master_id": 4,
+      "service_id": 5
+    }
+  ]
+}
